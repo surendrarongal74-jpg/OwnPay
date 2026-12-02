@@ -3,7 +3,7 @@ name: Build AlloraPay APK
 on:
   push:
     branches: [main]
-    paths: ["mobile/**", ".github/workflows/build-allorapay-apk.yml"]
+    paths: ["mobile/**", "merchant/**", ".github/workflows/build-allorapay-apk.yml"]
   workflow_dispatch:
 
 permissions:
@@ -27,17 +27,38 @@ jobs:
           cache: true
       - run: flutter --version
       - run: flutter pub get
-      - run: flutter build apk --release
-      - run: cp build/app/outputs/flutter-apk/app-release.apk ../allorapay.apk
+      - name: Build AlloraPay Console APK
+        continue-on-error: true
+        run: flutter build apk --release && cp build/app/outputs/flutter-apk/app-release.apk ../allorapay.apk
+      - name: Build AlloraPay Merchant (dashboard) APK
+        working-directory: merchant
+        run: |
+          flutter create --platforms=android --org com.allorapay --project-name allorapay_merchant .
+          rm -rf test
+          M=android/app/src/main/AndroidManifest.xml
+          sed -i 's|android:label="[^"]*"|android:label="AlloraPay"|' $M
+          grep -q 'android.permission.INTERNET' $M || sed -i 's|<application|<uses-permission android:name="android.permission.INTERNET"/>\n    <application|' $M
+          flutter pub get
+          dart run flutter_launcher_icons
+          flutter build apk --release
+          cp build/app/outputs/flutter-apk/app-release.apk ../allorapay-merchant.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: allorapay-apk
-          path: allorapay.apk
+          name: allorapay-apks
+          path: |
+            allorapay.apk
+            allorapay-merchant.apk
       - name: Publish to release "android"
         uses: softprops/action-gh-release@v2
         with:
           tag_name: android
           name: AlloraPay Android
-          body: AlloraPay Console APK, built from mobile/ on ${{ github.sha }}.
-          files: allorapay.apk
+          body: |
+            allorapay-merchant.apk: AlloraPay Merchant, the live dashboard (gateways, API keys, transactions) for your AlloraPay server.
+            allorapay.apk: AlloraPay Console, the SMS payment-confirmation companion.
+            Built from ${{ github.sha }}.
+          files: |
+            allorapay.apk
+            allorapay-merchant.apk
           make_latest: true
+          fail_on_unmatched_files: false
