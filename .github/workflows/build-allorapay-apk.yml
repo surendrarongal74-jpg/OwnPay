@@ -1,0 +1,43 @@
+name: Build AlloraPay APK
+
+on:
+  push:
+    branches: [main]
+    paths: ["mobile/**", ".github/workflows/build-allorapay-apk.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter --version
+      - run: flutter pub get
+      - run: flutter build apk --release
+      - run: cp build/app/outputs/flutter-apk/app-release.apk ../allorapay.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: allorapay-apk
+          path: allorapay.apk
+      - name: Publish to release "android"
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android
+          name: AlloraPay Android
+          body: AlloraPay Console APK, built from mobile/ on ${{ github.sha }}.
+          files: allorapay.apk
+          make_latest: true
