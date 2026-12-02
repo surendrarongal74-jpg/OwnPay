@@ -1,5 +1,5 @@
 -- ============================================================
--- OwnPay v0.1.0 - Unified Database Schema
+-- AlloraPay v0.1.0 - Unified Database Schema
 -- ============================================================
 
 SET NAMES utf8mb4;

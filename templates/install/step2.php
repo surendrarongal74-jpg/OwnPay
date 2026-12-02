@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex,nofollow">
-    <title>Database · OwnPay Setup</title>
+    <title>Database · AlloraPay Setup</title>
     <link rel="stylesheet" href="/assets/css/installer.css?v=4">
     <script nonce="<?php echo bin2hex(random_bytes(16)); ?>">
         (function(){var t=localStorage.getItem('op-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');})();
@@ -13,9 +13,9 @@
 <body>
 <header class="ins-header">
     <div class="ins-brand">
-        <img src="/assets/img/logo-light.svg" alt="OwnPay" class="op-logo-light" style="height: 32px; width: auto;">
-        <img src="/assets/img/logo-dark.svg" alt="OwnPay" class="op-logo-dark" style="height: 32px; width: auto;">
-        <span class="ins-name">OwnPay <span>Setup</span></span>
+        <img src="/assets/img/logo-light.svg" alt="AlloraPay" class="op-logo-light" style="height: 32px; width: auto;">
+        <img src="/assets/img/logo-dark.svg" alt="AlloraPay" class="op-logo-dark" style="height: 32px; width: auto;">
+        <span class="ins-name">AlloraPay <span>Setup</span></span>
     </div>
     <div class="ins-steps">
         <div class="ins-step done"><span class="ins-step-num">✓</span><span>Requirements</span></div>
@@ -133,7 +133,7 @@
     </div>
 </main>
 
-<div class="ins-footer">OwnPay · High-Transaction Secured Payment Platform · v<?php echo \OwnPay\Support\Version::CURRENT; ?></div>
+<div class="ins-footer">AlloraPay · High-Transaction Secured Payment Platform · v<?php echo \OwnPay\Support\Version::CURRENT; ?></div>
 
 <script nonce="<?php echo htmlspecialchars($csp_nonce ?? '', ENT_QUOTES, 'UTF-8'); ?>">
 var dbConfigPayload = null;

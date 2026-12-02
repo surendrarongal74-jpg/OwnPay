@@ -1,5 +1,5 @@
 /**
- * OwnPay Setup Wizard Page JS
+ * AlloraPay Setup Wizard Page JS
  */
 (function () {
     "use strict";

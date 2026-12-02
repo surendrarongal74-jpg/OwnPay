@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Plugins Page JS
+ * AlloraPay Admin - Plugins Page JS
  * Categorized tab filtering, status dropdown filtering, and real-time local search.
  */
 (function () {

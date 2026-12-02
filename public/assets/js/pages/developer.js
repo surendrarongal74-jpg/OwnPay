@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Developer Hub Page JS
+ * AlloraPay Admin - Developer Hub Page JS
  * Handles: tab switching, copy buttons, webhook test, secret generator.
  */
 (function () {

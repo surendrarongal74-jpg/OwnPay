@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin JS - sidebar, dropdowns, flash alerts, mobile UX.
+ * AlloraPay Admin JS - sidebar, dropdowns, flash alerts, mobile UX.
  * Prefix: op-
  * OWASP: CSRF token in all requests, no inline eval, CSP-friendly.
  */

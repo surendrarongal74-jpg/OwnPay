@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Fee Rules JS
+ * AlloraPay Admin - Fee Rules JS
  * Handles: type toggle (simple vs tiered), dynamic tiered rows add/remove.
  */
 (function () {

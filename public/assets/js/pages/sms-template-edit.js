@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - SMS Template Edit Page JS
+ * AlloraPay Admin - SMS Template Edit Page JS
  * Handles: live multi-pattern regex tester against /admin/sms-center/test-regex.
  */
 (function () {

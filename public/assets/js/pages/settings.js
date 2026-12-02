@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Settings Page JS
+ * AlloraPay Admin - Settings Page JS
  * Handles: tab switching, URL hash navigation, maintenance mode toggle,
  *          FAQ dynamic add/remove, Feature card dynamic add/remove.
  */

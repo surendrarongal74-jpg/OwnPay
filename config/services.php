@@ -249,8 +249,8 @@ return static function (\OwnPay\Container $c): void {
                 return '';
             }
         });
-        $appName = $_ENV['APP_NAME'] ?? 'OwnPay';
-        $twig->addGlobal('app_name', is_string($appName) ? $appName : 'OwnPay');
+        $appName = $_ENV['APP_NAME'] ?? 'AlloraPay';
+        $twig->addGlobal('app_name', is_string($appName) ? $appName : 'AlloraPay');
         // i18n dynamic translation setup
         $twig->addFunction(new \Twig\TwigFunction('__', function (string $key, array $replace = []) use ($c): string {
             $trans = $c->get(\OwnPay\Service\System\TranslationService::class);

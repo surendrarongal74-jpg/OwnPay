@@ -1,5 +1,5 @@
 /**
- * OwnPay Fetch Wrapper - CSRF-protected AJAX.
+ * AlloraPay Fetch Wrapper - CSRF-protected AJAX.
  * OWASP: Auto-attaches CSRF token, validates response, prevents open redirect.
  */
 (function () {

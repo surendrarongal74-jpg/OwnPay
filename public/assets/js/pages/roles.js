@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Roles & Permissions Page JS
+ * AlloraPay Admin - Roles & Permissions Page JS
  * Handles: edit role modal, permission group toggle.
  */
 (function () {

@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Invoice Edit Page JS
+ * AlloraPay Admin - Invoice Edit Page JS
  * Handles: dynamic line item add/remove.
  * Requires: window.OP_INVOICE_IDX (set by template)
  */

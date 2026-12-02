@@ -1,5 +1,5 @@
 /**
- * OwnPay Dashboard Contributors Page JS
+ * AlloraPay Dashboard Contributors Page JS
  * Handles anonymous dynamic fetching of contributors from GitHub,
  * 24-hour caching, de-duplication, and XSS-safe rendering.
  */
@@ -103,7 +103,7 @@
                 };
             }
         } catch (e) {
-            console.error("[OwnPay] Error reading localStorage cache:", e);
+            console.error("[AlloraPay] Error reading localStorage cache:", e);
         }
         return null;
     }
@@ -117,7 +117,7 @@
             localStorage.setItem(CACHE_KEY, JSON.stringify(data));
             localStorage.setItem(TIMESTAMP_KEY, Date.now().toString());
         } catch (e) {
-            console.error("[OwnPay] Error writing localStorage cache:", e);
+            console.error("[AlloraPay] Error writing localStorage cache:", e);
         }
     }
 
@@ -173,13 +173,13 @@
                 renderContributors(data);
             })
             .catch(function (error) {
-                console.warn("[OwnPay] Failed to load fresh contributors from GitHub:", error.message);
+                console.warn("[AlloraPay] Failed to load fresh contributors from GitHub:", error.message);
                 // Phase 3 Fallback: Load expired cache to prevent blank space
                 if (cached && cached.data) {
-                    console.log("[OwnPay] Rendering expired local cache fallback.");
+                    console.log("[AlloraPay] Rendering expired local cache fallback.");
                     renderContributors(cached.data);
                 } else {
-                    console.error("[OwnPay] No local cache available for fallback.");
+                    console.error("[AlloraPay] No local cache available for fallback.");
                 }
             });
     }

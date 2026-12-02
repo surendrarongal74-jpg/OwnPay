@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Devices Page JS
+ * AlloraPay Admin - Devices Page JS
  * Handles: tab switching, pairing dialog phases (generate -> QR -> auto "connected"),
  * real-time device status refresh + manual refresh, bulk select.
  *

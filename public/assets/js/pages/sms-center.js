@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - SMS Center Page JS
+ * AlloraPay Admin - SMS Center Page JS
  * Handles: tab switching, sandbox sub-tab switching, live regex tester,
  *          Smart SMS Analyzer (Method B), AI Prompt Generator (Method C),
  *          and the new AI JSON template auto-importer.

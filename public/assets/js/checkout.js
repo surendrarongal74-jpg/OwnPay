@@ -1,5 +1,5 @@
 /**
- * OwnPay Checkout JS
+ * AlloraPay Checkout JS
  * REQUIRES: window.opFetch (op-fetch.js loaded BEFORE)
  * CSP-safe: no eval/innerHTML
  */
@@ -415,7 +415,7 @@
 
         var footerEl = document.getElementById("mpFooter");
         if (footerEl) {
-            footerEl.textContent = "Secured by " + (cfg.brandName || "OwnPay");
+            footerEl.textContent = "Secured by " + (cfg.brandName || "AlloraPay");
         }
 
         var amountEl = document.getElementById("mpAmountValue");

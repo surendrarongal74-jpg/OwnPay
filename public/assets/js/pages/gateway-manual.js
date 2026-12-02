@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Manual Gateway Create / Edit Page JS
+ * AlloraPay Admin - Manual Gateway Create / Edit Page JS
  * Handles: dynamic input field add/remove, auto-slug from name.
  */
 (function () {

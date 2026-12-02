@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex,nofollow">
-    <title>Settings · OwnPay Setup</title>
+    <title>Settings · AlloraPay Setup</title>
     <link rel="stylesheet" href="/assets/css/installer.css?v=4">
     <script nonce="<?php echo bin2hex(random_bytes(16)); ?>">
         (function(){var t=localStorage.getItem('op-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark');})();
@@ -13,9 +13,9 @@
 <body>
 <header class="ins-header">
     <div class="ins-brand">
-        <img src="/assets/img/logo-light.svg" alt="OwnPay" class="op-logo-light" style="height: 32px; width: auto;">
-        <img src="/assets/img/logo-dark.svg" alt="OwnPay" class="op-logo-dark" style="height: 32px; width: auto;">
-        <span class="ins-name">OwnPay <span>Setup</span></span>
+        <img src="/assets/img/logo-light.svg" alt="AlloraPay" class="op-logo-light" style="height: 32px; width: auto;">
+        <img src="/assets/img/logo-dark.svg" alt="AlloraPay" class="op-logo-dark" style="height: 32px; width: auto;">
+        <span class="ins-name">AlloraPay <span>Setup</span></span>
     </div>
     <div class="ins-steps">
         <div class="ins-step done"><span class="ins-step-num">✓</span><span>Requirements</span></div>
@@ -36,7 +36,7 @@
 
             <div class="ins-field">
                 <label for="app_name">Application Name</label>
-                <input id="app_name" name="app_name" value="OwnPay" required>
+                <input id="app_name" name="app_name" value="AlloraPay" required>
             </div>
             <div class="ins-row">
                 <div class="ins-field">
@@ -73,7 +73,7 @@
         <div id="donePanel" class="ins-done" style="display:none">
             <div class="ins-done-icon">✓</div>
             <h2>Installation Complete!</h2>
-            <p>OwnPay is fully initialized. Environment configurations and secure cryptographic key rings are successfully locked.</p>
+            <p>AlloraPay is fully initialized. Environment configurations and secure cryptographic key rings are successfully locked.</p>
             <div class="ins-done-actions">
                 <a href="/admin/login" class="ins-btn">Open Master Admin Dashboard →</a>
                 <a href="/" class="ins-btn ins-btn-outline">Visit Portal Homepage</a>
@@ -88,7 +88,7 @@
     </div>
 </main>
 
-<div class="ins-footer">OwnPay · High-Transaction Secured Payment Platform · v<?php echo \OwnPay\Support\Version::CURRENT; ?></div>
+<div class="ins-footer">AlloraPay · High-Transaction Secured Payment Platform · v<?php echo \OwnPay\Support\Version::CURRENT; ?></div>
 
 <script nonce="<?php echo htmlspecialchars($csp_nonce ?? '', ENT_QUOTES, 'UTF-8'); ?>">
 document.getElementById('settingsForm').addEventListener('submit', async function(e) {

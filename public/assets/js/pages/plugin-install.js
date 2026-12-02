@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Plugin Install Page JS
+ * AlloraPay Admin - Plugin Install Page JS
  * Handles: drag-and-drop dropzone, file selection, upload submit state.
  */
 (function () {

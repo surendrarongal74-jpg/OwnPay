@@ -18,7 +18,7 @@ declare(strict_types=1);
  */
 return [
     // Identity parameters
-    'name'    => 'OwnPay',
+    'name'    => 'AlloraPay',
     'version' => \OwnPay\Support\Version::CURRENT,
     'codename'=> 'Genesis',
 

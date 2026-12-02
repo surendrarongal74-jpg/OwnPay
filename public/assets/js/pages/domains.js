@@ -1,5 +1,5 @@
 /**
- * OwnPay Admin - Domains Page JS
+ * AlloraPay Admin - Domains Page JS
  * Handles: card expand/collapse, scoped per-card tab switching, the Add Domain
  * wizard, and bespoke fetch-based submission for actions that must preserve
  * per-card expand/tab UI state (these forms carry data-no-ajax so admin.js's
